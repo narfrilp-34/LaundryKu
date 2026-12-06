@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="laundryku.view.PembayaranController" styleClass="konten">
+    <Label text="Pembayaran" styleClass="title"/>
+    <Label text="Pilih pesanan yang belum dibayar"/>
+    <ComboBox fx:id="cmbPesanan" prefWidth="520"/>
+    <Label fx:id="lblTotal" style="-fx-font-size:18px; -fx-font-weight:bold;"/>
+    <HBox spacing="10">
+        <ComboBox fx:id="cmbMetode" promptText="Metode" prefWidth="140"/>
+        <TextField fx:id="txtJumlah" promptText="Jumlah bayar (Rp)" prefWidth="200"/>
+    </HBox>
+    <HBox spacing="10">
+        <Button text="Bayar" styleClass="btn-primary" onAction="#bayar"/>
+    </HBox>
+    <Label fx:id="lblPesan"/>
+</VBox>

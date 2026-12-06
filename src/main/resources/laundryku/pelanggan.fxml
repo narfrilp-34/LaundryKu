@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="laundryku.view.PelangganController" styleClass="konten">
+    <Label text="Master Pelanggan" styleClass="title"/>
+    <TextField fx:id="txtCari" promptText="Cari nama atau no HP..."/>
+    <TableView fx:id="tabel" prefHeight="260">
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+        </columnResizePolicy>
+        <columns>
+            <TableColumn fx:id="colNama" text="Nama"/>
+            <TableColumn fx:id="colHp" text="No HP"/>
+            <TableColumn fx:id="colAlamat" text="Alamat"/>
+            <TableColumn fx:id="colJenis" text="Jenis"/>
+        </columns>
+    </TableView>
+    <HBox spacing="10">
+        <TextField fx:id="txtNama" promptText="Nama pelanggan" prefWidth="220"/>
+        <TextField fx:id="txtHp" promptText="No HP" prefWidth="150"/>
+        <ComboBox fx:id="cmbJenis" promptText="Jenis" prefWidth="120"/>
+    </HBox>
+    <TextField fx:id="txtAlamat" promptText="Alamat"/>
+    <HBox spacing="10">
+        <Button text="Simpan" styleClass="btn-primary" onAction="#simpan"/>
+        <Button text="Ubah" onAction="#ubah"/>
+        <Button text="Hapus" onAction="#hapus"/>
+        <Button text="Bersihkan" onAction="#bersih"/>
+    </HBox>
+    <Label fx:id="lblPesan"/>
+</VBox>

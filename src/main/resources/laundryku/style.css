@@ -1,0 +1,148 @@
+.bg {
+    -fx-background-color: #0B3C5D;
+}
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-padding: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.30), 24, 0, 0, 8);
+}
+.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0B3C5D;
+}
+.btn-primary {
+    -fx-background-color: #0891B2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+.btn-primary:hover {
+    -fx-background-color: #0E7490;
+}
+.error {
+    -fx-text-fill: #DC2626;
+}
+
+.logo-laundry {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+.logo-laundry-gelap {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0B3C5D;
+}
+.logo-ku {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #22D3EE;
+}
+.logo-ku-besar {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0891B2;
+}
+
+.samping {
+    -fx-background-color: #0B3C5D;
+    -fx-padding: 20;
+    -fx-spacing: 8;
+    -fx-min-width: 210;
+    -fx-pref-width: 210;
+}
+.judul-samping {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+.info-user {
+    -fx-text-fill: #A5F3FC;
+}
+.menu {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-alignment: center-left;
+    -fx-background-radius: 8;
+    -fx-padding: 9 12 9 12;
+    -fx-max-width: infinity;
+    -fx-cursor: hand;
+}
+.menu:hover {
+    -fx-background-color: rgba(255,255,255,0.14);
+}
+.menu-aktif {
+    -fx-background-color: #0891B2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.menu-aktif:hover {
+    -fx-background-color: #0891B2;
+}
+
+.konten {
+    -fx-background-color: #ECFEFF;
+    -fx-padding: 24;
+    -fx-spacing: 8;
+}
+.kartu {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-border-color: #A5F3FC;
+    -fx-border-radius: 16;
+    -fx-padding: 20;
+    -fx-spacing: 4;
+    -fx-min-width: 170;
+    -fx-pref-width: 190;
+    -fx-effect: dropshadow(gaussian, rgba(11,60,93,0.12), 12, 0, 0, 3);
+}
+.angka {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0B3C5D;
+}
+.keterangan {
+    -fx-text-fill: #64748B;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #A5F3FC;
+    -fx-border-radius: 10;
+}
+.table-view .column-header-background {
+    -fx-background-color: #0B3C5D;
+    -fx-background-radius: 10 10 0 0;
+}
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #0B3C5D;
+    -fx-border-color: transparent rgba(255,255,255,0.30) transparent transparent;
+    -fx-size: 38px;
+}
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-cell-size: 36px;
+}
+.table-row-cell:odd {
+    -fx-background-color: #F0FDFF;
+}
+.table-row-cell:selected {
+    -fx-background-color: #0891B2;
+}
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: white;
+}
+.table-cell {
+    -fx-alignment: center-left;
+    -fx-padding: 0 10 0 10;
+}
